@@ -2,6 +2,8 @@
 
 3D-tisknutelná pouzdra (duté válce) jako redukce mezi čepem sekačky a ložiskem kola.
 
+> **➡️ [STÁHNOUT FINÁLNÍ KUS — `sekacka_FINAL.3mf`](https://github.com/HanzCZ/sekacka-fix/raw/main/sekacka_FINAL.3mf)** — otevřít v Bambu Studio → Slice → Print.
+
 ```
 čep sekačky  →  [ VÁLEC / pouzdro ]  →  ložisko 6201 v kole
                   ID (díra)              OD (vnějšek ~12 mm)
@@ -13,7 +15,7 @@ Ložisko kola: **6201** (vnitřní díra 12 mm, šířka 10 mm).
 
 ## Finální kus
 
-Soubor **`sekacka_FINAL.3mf`** — vítězná varianta ověřená testem:
+**[⬇️ sekacka_FINAL.3mf](https://github.com/HanzCZ/sekacka-fix/raw/main/sekacka_FINAL.3mf)** — vítězná varianta ověřená testem:
 
 | Parametr | Hodnota |
 |---|---|
